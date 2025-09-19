@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>lykias</title>
+  <meta name="description" content="Lykias - Sanal profil. Sohbet, sunum ve iletişim."/>
+  <style>
+    /* Basit, tek dosyalık stil - siyah arka plan ve neon vurgular */
+    :root{
+      --bg:#000000;
+      --card:#969696;
+      --accent:#ff0000; /* mor */
+      --accent-2:#ff0000; /* mavi-cyan */
+      --glass: rgba(255, 0, 0, 0.03);
+      --muted: rgb(255, 255, 255);
+    }
+    *{box-sizing:border-box}
+    html,body{height: %10px;}
+    body{
+      margin:0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Bold, "Helvetica Neue", Arial;
+      background: radial-gradient(1200px 600px at 10% 10%, rgba(138,43,226,0.06), transparent 8%),
+                  radial-gradient(1000px 500px at 90% 90%, rgba(0,229,255,0.04), transparent 8%),
+                  var(--bg);
+      color:#fff;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:40px;
+    }
+
+    .container{
+      max-width:980px;
+      width:100%;
+      text-align:center;
+      padding:48px;
+      border-radius:12px;
+      background: linear-gradient(180deg, rgba(255, 0, 0, 0.02), rgba(255, 0, 0, 0.01));
+      box-shadow: 0 10px 40px rgba(224, 4, 4, 0.7), inset 0 1px 0 rgba(235, 5, 5, 0.02);
+      backdrop-filter: blur(6px);
+      border:1px solid rgba(255, 0, 0, 0.03);
+    }
+
+    .logo{
+      font-weight:800;
+      font-size:48px;
+      letter-spacing:2px;
+      margin:6px 0 8px;
+      background: linear-gradient(90deg,var(--accent),var(--accent-2));
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+    }
+
+    .tag{
+      color:var(--muted);
+      margin-bottom:20px;
+      font-size:15px;
+    }
+
+    .promo{
+      font-size:18px;
+      line-height:1.6;
+      max-width:760px;
+      margin:0 auto 26px;
+      color:rgba(255,255,255,0.9);
+    }
+
+    .actions{
+      display:flex;
+      gap:12px;
+      justify-content:center;
+      margin-top:10px;
+    }
+
+    .btn{
+      padding:12px 18px;
+      border-radius:10px;
+      border:1px solid rgba(223, 6, 6, 0.06);
+      cursor:pointer;
+      font-weight:600;
+      backdrop-filter: blur(4px);
+      transition:transform .18s ease, box-shadow .18s ease;
+      background: linear-gradient(180deg, rgba(218, 0, 0, 0.02), rgba(255,255,255,0.01));
+      color:inherit;
+    }
+    .btn:hover{transform:translateY(-4px); box-shadow:0 8px 30px rgba(138,43,226,0.08)}
+
+    .primary{
+      background: linear-gradient(90deg,var(--accent),var(--accent-2));
+      color:#000;
+    }
+
+    .secondary{border:1px solid rgba(255,255,255,0.06)}
+
+    /* Sosyal ikon blok - sabit, sol alt */
+    .social-fixed{
+      position:fixed;
+      left:720px;
+      bottom:640px;
+      display:flex;
+      flex-direction:column;
+      gap: 10px;
+      z-index:999;
+    }
+    .social-btn{
+      width:110px;
+      height:110px;
+      border-radius:120px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-decoration:none;
+      color:rgb(255, 0, 0);
+      border:10px solid rgba(214, 13, 13, 0.04);
+      background:var(--glass);
+      transition:transform .12s ease, box-shadow .12s ease;
+      backdrop-filter: blur(6px);
+    }
+    .social-btn:hover{transform:translateY(-6px); box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+    .social-label{font-size:11px; display:block; margin-top:6px; color:var(--muted); text-align:center}
+
+    /* responsive */
+    @media (max-width:600px){
+      .logo{font-size:76px}
+      .container{padding:28px}
+      .social-btn{width:100px; height:48px}
+    }
+
+    /* small credit bottom-right */
+    .credit{position:fixed; right:12px; bottom:8px; font-size:12px; color:rgba(255,255,255,0.25)}
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <h1 class="logo">Lykias</h1>
+    <div class="tag">
+        <strong>Cyber Security</strong> </div>
+        <strong>I'm Lykias I've been working on Cyber Security for 5 years. I've identified vulnerabilities in many websites. I've opened and closed many Instagram accounts. I've identified many criminals. If you have any problems, you can text me on my WhatsApp number on the right and get a 24/7 response.<strong
+    <div class="actions">
+    </main>
+
+  <!-- Sabit sosyal butonlar (sol-altta) -->
+  <div class="social-fixed" aria-hidden="false">
+    <!-- WhatsApp -->
+    <a class="social-btn" href="https://wa.me/17423864828" target="_blank" rel="noopener noreferrer" title="WhatsApp ile iletişime geç">
+      <!-- WhatsApp SVG -->
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden>
+        <path d="M20.52 3.48A11.86 11.86 0 0 0 12 0C5.37 0 .02 5.36.02 12a11.8 11.8 0 0 0 2.06 6.34L0 24l5.97-2.03A11.85 11.85 0 0 0 12 24c6.63 0 12-5.36 12-12 0-3.2-1.25-6.22-3.48-8.52z" fill="url(#g1)"/>
+        <defs>
+          <linearGradient id="g1" x1="0" x2="1">
+            <stop offset="0" stop-color="#25D366"/>
+            <stop offset="1" stop-color="#128C7E"/>
+          </linearGradient>
+        </defs>
+        <path d="M17.5 14.1c-.3-.15-1.76-.86-2.03-.96-.27-.1-.47-.15-.67.15s-.77.96-.95 1.16c-.18.2-.36.22-.66.07-.3-.15-1.27-.47-2.41-1.49-.89-.78-1.49-1.74-1.66-2.04-.17-.3-.02-.46.13-.61.13-.13.3-.36.45-.54.15-.18.2-.3.3-.5.1-.2 0-.37-.02-.52-.02-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37s-1.03 1.01-1.03 2.46 1.06 2.86 1.21 3.06c.15.2 2.09 3.2 5.06 4.49 2.97 1.29 2.97.86 3.5.81.53-.05 1.76-.72 2.01-1.42.25-.69.25-1.28.18-1.42-.07-.14-.26-.2-.56-.35z" fill="#fff"/>
+      </svg>
+    </a>
+
+    <!-- Instagram -->
+    <a class="social-btn" href="https://instagram.com/" target="_blank" rel="noopener noreferrer" title="Instagram"> 
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden>
+        <linearGradient id="igG" x1="0" x2="1">
+          <stop offset="0" stop-color="#feda75"/>
+          <stop offset="0.5" stop-color="#d62976"/>
+          <stop offset="1" stop-color="#4f5bd5"/>
+        </linearGradient>
+        <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5z" stroke="url(#igG)" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M12 8.2a3.8 3.8 0 1 0 0 7.6 3.8 3.8 0 0 0 0-7.6z" stroke="url(#igG)" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="17.5" cy="6.5" r="0.6" fill="url(#igG)"/>
+      </svg>
+    </a>
+  </div>
+
+  <div class="credit">lykias.xyz • hazır</div>
+
+  <script>
+    // Basit CTA davranışı - gerektiğinde özelleştir
+    function openCTADialog(e){
+      e.preventDefault();
+      const href = e.currentTarget.getAttribute('href');
+      // küçük bir görüntü efekti
+      const orig = e.currentTarget.innerText;
+      e.currentTarget.innerText = 'Yönlendiriliyor...';
+      setTimeout(()=> e.currentTarget.innerText = orig, 900);
+      // normalde burada modal ya da gerçek yönlendirme yapabilirsin
+      // örnek: window.location.href = 'https://discord.gg/yourInvite'
+    }
+
+    // Kullanıcı telefonunu otomatik doldurmak istersen: replace with real number
+    // document.querySelector('.social-fixed a[href^="https://wa.me/"]').href = 'https://wa.me/17423864828';
+  </script>
+</body>
+</html>
